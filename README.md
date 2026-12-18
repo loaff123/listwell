@@ -1,8 +1,10 @@
 # Listwell
 
+Mia entered `+61 491 570 006` on one enquiry and `0491 570 006` on another. Both rows belong to the same person in this example. Amy and Leo share an email address, but they are two people. I built Listwell to make it easy to check that distinction before exporting a contact list.
+
 [Open the live demo](https://loaff123.github.io/listwell/) · [中文版演示](https://loaff123.github.io/listwell/#zh) · [Watch the 24-second walkthrough](examples/Listwell-demo.mp4) · [Download the example workbook](examples/Studio-contacts.xlsx)
 
-**A contact list cleaner for Australian small businesses.** Compare entries, review conflicts, then download an Excel workbook. The browser and command line use the same JavaScript rules. [简体中文](#简体中文)
+The browser and command line use the same JavaScript rules. [简体中文](#简体中文) · [All five small business demos](https://loaff123.github.io/listwell/showcase/)
 
 Open [index.html](index.html) from a local copy. No account, server or package installation is needed. A fictional studio enquiry list loads automatically.
 
@@ -58,7 +60,7 @@ The root page uses relative assets and works on a static host such as GitHub Pag
 
 ## 简体中文
 
-Listwell 是一个适用于澳洲常见联系方式的名单整理工具。[在线试用](https://loaff123.github.io/listwell/#zh)，或在本地打开 [index.html](index.html)，右上角切换中文。无需安装依赖，数据只在设备上处理。页面自带[虚构的设计工作室询盘](examples/studio-enquiries.csv)，用于演示和练习。[示例工作簿](examples/Studio-contacts.xlsx)展示第 3 步更正后的结果。
+同一个人用两种格式填了电话，怎么识别出来？如果两个人共用一个邮箱，又该怎么处理？我用一份[虚构的设计工作室询盘](examples/studio-enquiries.csv)做了这个例子。[在线试用](https://loaff123.github.io/listwell/#zh)，或在本地打开 [index.html](index.html)，右上角切换中文。无需安装依赖，数据只在设备上处理。[示例工作簿](examples/Studio-contacts.xlsx)展示第 3 步更正后的结果。[查看全部五个案例](https://loaff123.github.io/listwell/showcase/#zh)。
 
 ### 试用示例
 
