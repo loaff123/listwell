@@ -1,0 +1,10 @@
+dist/
+node_modules/
+~$*
+*.xlsx
+!examples/Studio-contacts.xlsx
+*.tsv
+*.csv
+!examples/studio-enquiries.csv
+.DS_Store
+Thumbs.db

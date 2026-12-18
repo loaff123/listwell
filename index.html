@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Clean up a contact list, compare duplicate records and export an Excel workbook on your own device.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Listwell · Contact cleanup</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2301795b'/%3E%3Cpath d='M8 16l5 5 11-11' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <header><div class="wrap nav">
+    <div class="wordmark"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+      <rect width="36" height="36" rx="10" fill="#047a5b"/>
+      <path d="M9 10.5h12M9 17h8M9 23.5h4" stroke="#fff" stroke-width="3.1" stroke-linecap="round"/>
+      <path d="m18 22.5 3.3 3.2L29 16" stroke="#a7f4b9" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>Listwell</div>
+    <nav id="nav" aria-label="Listwell"></nav>
+  </div></header>
+  <main class="wrap">
+    <div id="title"></div>
+    <section id="summary" class="panel"></section>
+    <div class="workspace">
+      <section class="panel list">
+        <div class="tools" id="tools"></div>
+        <div id="results"></div>
+      </section>
+      <aside id="detail" class="panel"></aside>
+    </div>
+    <footer id="footer"></footer>
+  </main>
+  <dialog id="modal" aria-labelledby="heading"></dialog>
+  <div id="notice" role="status"></div>
+  <noscript>Enable JavaScript to clean contacts locally.</noscript>
+  <script src="src/sample.js"></script>
+  <script src="src/clean.js"></script>
+  <script src="src/report.js"></script>
+  <script src="src/xlsx.js"></script>
+  <script src="src/ui.js"></script>
+</body>
+</html>
